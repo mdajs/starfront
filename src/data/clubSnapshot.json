@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-03T12:06:04.796Z",
+  "syncedAt": "2026-12-03T13:30:09.055Z",
   "club": {
     "slug": "club-d823d67a",
     "name": "夢 ㆍ 𝑌𝑢𝑚𝑒",
@@ -201,12 +201,12 @@
       "joined": 1795659595,
       "activityTier": "weekly",
       "ratings": {
-        "rapid": 1646,
+        "rapid": 1654,
         "blitz": 1511,
         "bullet": 1468,
         "daily": null
       },
-      "bestRating": 1646
+      "bestRating": 1654
     },
     {
       "username": "ystrawberry",
@@ -243,7 +243,7 @@
         "rapid": 869,
         "blitz": 1067,
         "bullet": 962,
-        "daily": 737
+        "daily": 708
       },
       "bestRating": 1067
     },
@@ -347,9 +347,9 @@
         "rapid": 320,
         "blitz": 270,
         "bullet": 232,
-        "daily": 673
+        "daily": 670
       },
-      "bestRating": 673
+      "bestRating": 670
     },
     {
       "username": "letseon133",

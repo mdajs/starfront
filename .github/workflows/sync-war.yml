@@ -1,0 +1,31 @@
+name: Sync Chess.com Club War
+
+on:
+  schedule:
+    # Runs every 30 minutes (UTC)
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+jobs:
+  sync-war:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Sync Chess.com data and push to Supabase
+        env:
+          CLUB_SLUG: club-d823d67a
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_ANON_KEY: ${{ secrets.SUPABASE_ANON_KEY }}
+          YUME_ADMIN_PASSCODE: ${{ secrets.YUME_ADMIN_PASSCODE }}
+        run: npm run sync

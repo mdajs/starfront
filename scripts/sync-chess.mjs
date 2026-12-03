@@ -1,6 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { createClient } from '@supabase/supabase-js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT_DIR = path.resolve(__dirname, '..');
@@ -55,7 +56,11 @@ function determineWinner(whiteResult, blackResult) {
   return 'draw';
 }
 
-export async function syncClubData(clubSlug = DEFAULT_CLUB_SLUG, log = console.log) {
+export async function syncClubData(
+  clubSlug = DEFAULT_CLUB_SLUG,
+  log = console.log,
+  { uploadToSupabase = false } = {}
+) {
   log(`[Sync] Fetching club profile for "${clubSlug}"...`);
   const clubProfile = await fetchChessApi(`https://api.chess.com/pub/club/${clubSlug}`);
   if (!clubProfile) {
@@ -228,11 +233,38 @@ export async function syncClubData(clubSlug = DEFAULT_CLUB_SLUG, log = console.l
   log(
     `[Sync] Done! ${roster.length} members, ${intraClubGames.length} intra-club games, ${matchPerformances.length} match board wins saved.`
   );
+
+  if (uploadToSupabase) {
+    const supabaseUrl = (process.env.SUPABASE_URL || process.env.VITE_SUPABASE_URL || '').trim();
+    const supabaseKey = (
+      process.env.SUPABASE_ANON_KEY ||
+      process.env.VITE_SUPABASE_ANON_KEY ||
+      ''
+    ).trim();
+    const passcode = process.env.YUME_ADMIN_PASSCODE || '';
+
+    if (supabaseUrl && supabaseKey) {
+      log('[Sync] Uploading snapshot to Supabase...');
+      const sb = createClient(supabaseUrl, supabaseKey);
+      const { error } = await sb.rpc('save_war_snapshot', {
+        p_club_slug: clubSlug.toLowerCase(),
+        p_payload: snapshot,
+        p_passcode: passcode,
+      });
+      if (error) {
+        throw new Error(`Supabase upload failed: ${error.message}`);
+      }
+      log('[Sync] Supabase war_snapshots updated!');
+    } else {
+      log('[Sync] SUPABASE_URL / SUPABASE_ANON_KEY not set — skipped remote upload.');
+    }
+  }
+
   return snapshot;
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  syncClubData().catch((err) => {
+  syncClubData(DEFAULT_CLUB_SLUG, console.log, { uploadToSupabase: true }).catch((err) => {
     console.error('[Sync Error]', err);
     process.exit(1);
   });
