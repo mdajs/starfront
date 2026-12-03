@@ -6,6 +6,16 @@ import {
   computeFactionStandings,
   buildClubNewsReport,
 } from './engine/warEngine';
+import {
+  isSupabaseConfigured,
+  supabase,
+  fetchGlobalOverrides,
+  fetchGlobalSnapshot,
+  verifyAdminPasscode,
+  saveGlobalFactionOverride,
+  resetGlobalFactionOverrides,
+  saveGlobalSnapshot,
+} from './lib/supabase';
 import StarMap from './components/StarMap';
 import SectorInspector from './components/SectorInspector';
 import TimelineControls from './components/TimelineControls';
@@ -31,11 +41,98 @@ export default function App() {
     }
   });
 
+  const [supabaseConnected, setSupabaseConnected] = useState(false);
+  const [adminPasscode, setAdminPasscode] = useState(() => {
+    try {
+      return sessionStorage.getItem('yume_admin_passcode') || '';
+    } catch {
+      return '';
+    }
+  });
+  const [isAdminUnlocked, setIsAdminUnlocked] = useState(false);
+  const [adminError, setAdminError] = useState('');
+
   const [tab, setTab] = useState('map');
   const [selectedSectorId, setSelectedSectorId] = useState('S00');
   const [isSyncing, setIsSyncing] = useState(false);
   const [syncMessage, setSyncMessage] = useState('');
   const [copiedReport, setCopiedReport] = useState(false);
+
+  // Load shared overrides & snapshot from Supabase + subscribe to realtime updates
+  useEffect(() => {
+    if (!isSupabaseConfigured || !supabase) return undefined;
+
+    let cancelled = false;
+    const clubSlug = initialSnapshot.club.slug;
+
+    async function loadFromSupabase() {
+      try {
+        const [globalOverrides, globalSnapshot] = await Promise.all([
+          fetchGlobalOverrides(),
+          fetchGlobalSnapshot(clubSlug),
+        ]);
+        if (cancelled) return;
+
+        setSupabaseConnected(true);
+        if (globalOverrides) {
+          setOverrides({ ...initialOverrides, ...globalOverrides });
+        }
+        if (globalSnapshot && globalSnapshot.syncedAt >= initialSnapshot.syncedAt) {
+          setSnapshot(globalSnapshot);
+        }
+
+        // Re-verify stored session passcode if present
+        if (adminPasscode) {
+          const ok = await verifyAdminPasscode(adminPasscode);
+          if (!cancelled) setIsAdminUnlocked(ok);
+        }
+      } catch (err) {
+        if (!cancelled) {
+          setSupabaseConnected(false);
+          console.warn('Supabase sync unavailable:', err.message);
+        }
+      }
+    }
+
+    loadFromSupabase();
+
+    const channel = supabase
+      .channel('yume-starfront-global')
+      .on(
+        'postgres_changes',
+        { event: '*', schema: 'public', table: 'faction_overrides' },
+        async () => {
+          try {
+            const latest = await fetchGlobalOverrides();
+            if (!cancelled && latest) {
+              setOverrides({ ...initialOverrides, ...latest });
+            }
+          } catch {
+            // ignore transient errors
+          }
+        }
+      )
+      .on(
+        'postgres_changes',
+        { event: '*', schema: 'public', table: 'war_snapshots' },
+        async () => {
+          try {
+            const latestSnap = await fetchGlobalSnapshot(clubSlug);
+            if (!cancelled && latestSnap) {
+              setSnapshot(latestSnap);
+            }
+          } catch {
+            // ignore transient errors
+          }
+        }
+      )
+      .subscribe();
+
+    return () => {
+      cancelled = true;
+      supabase.removeChannel(channel);
+    };
+  }, []);
 
   const war = useMemo(() => simulateWar(snapshot, overrides), [snapshot, overrides]);
   const maxFrame = war.frames.length - 1;
@@ -44,13 +141,11 @@ export default function App() {
   const [isPlaying, setIsPlaying] = useState(false);
   const [speedMs, setSpeedMs] = useState(450);
 
-  // Keep frameIndex clamped if new data or overrides arrive
   useEffect(() => {
     setFrameIndex(maxFrame);
     setIsPlaying(false);
   }, [maxFrame]);
 
-  // Playback timer
   useEffect(() => {
     if (!isPlaying) return undefined;
     if (frameIndex >= maxFrame) {
@@ -88,6 +183,41 @@ export default function App() {
     setSpeedMs((prev) => (prev === 850 ? 450 : prev === 450 ? 200 : 850));
   };
 
+  const handleUnlockAdmin = async (passcode) => {
+    setAdminError('');
+    try {
+      const ok = await verifyAdminPasscode(passcode);
+      if (ok) {
+        setIsAdminUnlocked(true);
+        setAdminPasscode(passcode);
+        try {
+          sessionStorage.setItem('yume_admin_passcode', passcode);
+        } catch {
+          // ignore
+        }
+        return true;
+      }
+      if (passcode !== '') {
+        setAdminError('Wrong admin passcode.');
+      }
+      return false;
+    } catch (err) {
+      setAdminError(`Supabase error: ${err.message}`);
+      return false;
+    }
+  };
+
+  const handleLockAdmin = () => {
+    setIsAdminUnlocked(false);
+    setAdminPasscode('');
+    setAdminError('');
+    try {
+      sessionStorage.removeItem('yume_admin_passcode');
+    } catch {
+      // ignore
+    }
+  };
+
   const handleSyncLive = async () => {
     setIsSyncing(true);
     setSyncMessage('Syncing Chess.com PubAPI...');
@@ -97,9 +227,16 @@ export default function App() {
       const data = await res.json();
       if (data.ok && data.snapshot) {
         setSnapshot(data.snapshot);
-        setSyncMessage(
-          `Synced ${data.snapshot.roster.length} members & ${data.snapshot.intraClubGames.length} games`
-        );
+        if (supabaseConnected && isAdminUnlocked) {
+          await saveGlobalSnapshot(data.snapshot.club.slug, data.snapshot, adminPasscode);
+          setSyncMessage(
+            `Synced ${data.snapshot.roster.length} members & ${data.snapshot.intraClubGames.length} games (Saved to Supabase!)`
+          );
+        } else {
+          setSyncMessage(
+            `Synced ${data.snapshot.roster.length} members & ${data.snapshot.intraClubGames.length} games`
+          );
+        }
       } else {
         throw new Error(data.error || 'Sync failed');
       }
@@ -118,22 +255,43 @@ export default function App() {
     setTimeout(() => setCopiedReport(false), 2200);
   };
 
-  const handleOverrideFaction = (username, factionId) => {
-    const next = { ...overrides, [username.toLowerCase()]: factionId };
+  const handleOverrideFaction = async (username, factionId) => {
+    const uname = username.toLowerCase();
+    const next = { ...overrides, [uname]: factionId };
     setOverrides(next);
-    try {
-      localStorage.setItem('yume_faction_overrides', JSON.stringify(next));
-    } catch {
-      // ignore storage quota errors
+    setAdminError('');
+
+    if (supabaseConnected && isAdminUnlocked) {
+      try {
+        await saveGlobalFactionOverride(uname, factionId, adminPasscode);
+      } catch (err) {
+        setAdminError(`Failed to save globally: ${err.message}`);
+      }
+    } else {
+      try {
+        localStorage.setItem('yume_faction_overrides', JSON.stringify(next));
+      } catch {
+        // ignore storage quota errors
+      }
     }
   };
 
-  const handleResetOverrides = () => {
+  const handleResetOverrides = async () => {
     setOverrides(initialOverrides);
-    try {
-      localStorage.removeItem('yume_faction_overrides');
-    } catch {
-      // ignore
+    setAdminError('');
+
+    if (supabaseConnected && isAdminUnlocked) {
+      try {
+        await resetGlobalFactionOverrides(adminPasscode);
+      } catch (err) {
+        setAdminError(`Failed to reset globally: ${err.message}`);
+      }
+    } else {
+      try {
+        localStorage.removeItem('yume_faction_overrides');
+      } catch {
+        // ignore
+      }
     }
   };
 
@@ -152,7 +310,9 @@ export default function App() {
           <div>
             <h1 className="brand-title">
               <span>{snapshot.club.name} // STARFRONT</span>
-              <span className="pill-live">SECTOR WAR</span>
+              <span className="pill-live">
+                {supabaseConnected ? 'GLOBAL LIVE' : 'SECTOR WAR'}
+              </span>
             </h1>
             <div className="brand-sub">
               {snapshot.roster.length} Pilots · {snapshot.intraClubGames.length} Intra-Club Clashes · Synced{' '}
@@ -374,8 +534,13 @@ export default function App() {
         <RosterView
           playerStats={war.playerStats}
           overrides={overrides}
+          supabaseConnected={supabaseConnected}
+          isAdminUnlocked={isAdminUnlocked}
+          onUnlockAdmin={handleUnlockAdmin}
+          onLockAdmin={handleLockAdmin}
           onOverrideFaction={handleOverrideFaction}
           onResetOverrides={handleResetOverrides}
+          adminError={adminError}
         />
       )}
 
@@ -421,16 +586,15 @@ export default function App() {
           </div>
 
           <div className="rule-card">
-            <h3>3. Balanced Faction Drafting</h3>
+            <h3>3. Global Teams via Supabase</h3>
             <p>
-              All 57 members of <strong>{snapshot.club.name}</strong> are snake-drafted across{' '}
+              All 57 members of <strong>{snapshot.club.name}</strong> start balanced across{' '}
               <strong>Aether Protocol</strong>, <strong>Crimson Eclipse</strong>, and{' '}
-              <strong>Obsidian Singularity</strong> by activity and peak rating so every faction
-              has balanced firepower.
+              <strong>Obsidian Singularity</strong>.
             </p>
             <p>
-              Want to tweak teams? Go to <strong>Fleet Roster</strong>, swap anyone&apos;s faction
-              live, and copy the override JSON into <code>src/data/factionOverrides.json</code>.
+              When Supabase is connected, unlock Admin in <strong>Fleet Roster</strong> to save team
+              changes globally in real time for every visitor.
             </p>
           </div>
 
@@ -441,8 +605,9 @@ export default function App() {
               your Chess.com club news or Discord.
             </p>
             <p>
-              You can deploy this app for free on Vercel, Netlify, or GitHub Pages, and refresh data
-              anytime with <code>npm run sync</code> (or a scheduled GitHub Action).
+              Deploy free on Vercel, Netlify, or GitHub Pages, and add{' '}
+              <code>VITE_SUPABASE_URL</code> + <code>VITE_SUPABASE_ANON_KEY</code> as environment
+              variables.
             </p>
           </div>
         </div>
