@@ -144,7 +144,10 @@ begin
 end;
 $$;
 
--- Grant execute permissions to anon & authenticated browser clients
+-- Grant read & RPC execute permissions to anon & authenticated browser clients
+grant usage on schema public to anon, authenticated;
+grant select on public.faction_overrides to anon, authenticated;
+grant select on public.war_snapshots to anon, authenticated;
 grant execute on function public.set_faction_override(text, text, text) to anon, authenticated;
 grant execute on function public.reset_faction_overrides(text) to anon, authenticated;
 grant execute on function public.verify_admin_passcode(text) to anon, authenticated;
