@@ -1,0 +1,3161 @@
+{
+  "syncedAt": "2026-12-03T12:06:04.796Z",
+  "club": {
+    "slug": "club-d823d67a",
+    "name": "夢 ㆍ 𝑌𝑢𝑚𝑒",
+    "url": "https://www.chess.com/club/club-d823d67a",
+    "icon": "https://images.chesscomfiles.com/chess-clubs-images-prod/club-images/avatar/8401ff3f-702e-4d31-bce4-73ee6d0036d1.png",
+    "membersCount": 56,
+    "matchesSummary": {
+      "finished": 6,
+      "inProgress": 0,
+      "registered": 1
+    }
+  },
+  "roster": [
+    {
+      "username": "a_lone_ace",
+      "displayName": "a_lone_ace",
+      "joined": 1792311825,
+      "activityTier": "weekly",
+      "ratings": {
+        "rapid": 1018,
+        "blitz": 870,
+        "bullet": 913,
+        "daily": 811
+      },
+      "bestRating": 1018
+    },
+    {
+      "username": "bvanlysb",
+      "displayName": "bvanlysb",
+      "joined": 1796323451,
+      "activityTier": "weekly",
+      "ratings": {
+        "rapid": 961,
+        "blitz": 1230,
+        "bullet": 1461,
+        "daily": 951
+      },
+      "bestRating": 1461
+    },
+    {
+      "username": "i-love-doing-puzzles",
+      "displayName": "i-love-doing-puzzles",
+      "joined": 1794539338,
+      "activityTier": "weekly",
+      "ratings": {
+        "rapid": 797,
+        "blitz": 436,
+        "bullet": null,
+        "daily": 804
+      },
+      "bestRating": 804
+    },
+    {
+      "username": "itz_meow90",
+      "displayName": "itz_meow90",
+      "joined": 1795787771,
+      "activityTier": "weekly",
+      "ratings": {
+        "rapid": 1297,
+        "blitz": null,
+        "bullet": 961,
+        "daily": 1112
+      },
+      "bestRating": 1297
+    },
+    {
+      "username": "kio-kuro",
+      "displayName": "kio-kuro",
+      "joined": 1795772427,
+      "activityTier": "weekly",
+      "ratings": {
+        "rapid": 413,
+        "blitz": 546,
+        "bullet": null,
+        "daily": null
+      },
+      "bestRating": 546
+    },
+    {
+      "username": "kocho-senpai",
+      "displayName": "kocho-senpai",
+      "joined": 1790321322,
+      "activityTier": "weekly",
+      "ratings": {
+        "rapid": 929,
+        "blitz": 559,
+        "bullet": 289,
+        "daily": 834
+      },
+      "bestRating": 929
+    },
+    {
+      "username": "lekibobo",
+      "displayName": "lekibobo",
+      "joined": 1795949625,
+      "activityTier": "weekly",
+      "ratings": {
+        "rapid": 519,
+        "blitz": 239,
+        "bullet": 221,
+        "daily": 456
+      },
+      "bestRating": 519
+    },
+    {
+      "username": "mid-knightmare-25",
+      "displayName": "mid-knightmare-25",
+      "joined": 1790159814,
+      "activityTier": "weekly",
+      "ratings": {
+        "rapid": 1515,
+        "blitz": 733,
+        "bullet": 823,
+        "daily": 511
+      },
+      "bestRating": 1515
+    },
+    {
+      "username": "mizuno_yoru",
+      "displayName": "mizuno_yoru",
+      "joined": 1795612187,
+      "activityTier": "weekly",
+      "ratings": {
+        "rapid": 1209,
+        "blitz": 1143,
+        "bullet": 983,
+        "daily": 1311
+      },
+      "bestRating": 1311
+    },
+    {
+      "username": "myheartplayedthedutches",
+      "displayName": "myheartplayedthedutches",
+      "joined": 1795813533,
+      "activityTier": "weekly",
+      "ratings": {
+        "rapid": 749,
+        "blitz": null,
+        "bullet": 864,
+        "daily": null
+      },
+      "bestRating": 864
+    },
+    {
+      "username": "one_step_forward_chessyt",
+      "displayName": "one_step_forward_chessyt",
+      "joined": 1795791845,
+      "activityTier": "weekly",
+      "ratings": {
+        "rapid": 923,
+        "blitz": 506,
+        "bullet": 545,
+        "daily": 227
+      },
+      "bestRating": 923
+    },
+    {
+      "username": "reinhardan_astrea",
+      "displayName": "reinhardan_astrea",
+      "joined": 1795215344,
+      "activityTier": "weekly",
+      "ratings": {
+        "rapid": 988,
+        "blitz": 838,
+        "bullet": 365,
+        "daily": 657
+      },
+      "bestRating": 988
+    },
+    {
+      "username": "shiro-knight",
+      "displayName": "shiro-knight",
+      "joined": 1789369477,
+      "activityTier": "weekly",
+      "ratings": {
+        "rapid": 1996,
+        "blitz": null,
+        "bullet": null,
+        "daily": null
+      },
+      "bestRating": 1996
+    },
+    {
+      "username": "tomiaka_giyu_6769",
+      "displayName": "tomiaka_giyu_6769",
+      "joined": 1796325437,
+      "activityTier": "weekly",
+      "ratings": {
+        "rapid": 455,
+        "blitz": 378,
+        "bullet": 423,
+        "daily": 586
+      },
+      "bestRating": 586
+    },
+    {
+      "username": "xxempatheticxx",
+      "displayName": "xxempatheticxx",
+      "joined": 1795659595,
+      "activityTier": "weekly",
+      "ratings": {
+        "rapid": 1646,
+        "blitz": 1511,
+        "bullet": 1468,
+        "daily": null
+      },
+      "bestRating": 1646
+    },
+    {
+      "username": "ystrawberry",
+      "displayName": "ystrawberry",
+      "joined": 1789274808,
+      "activityTier": "weekly",
+      "ratings": {
+        "rapid": 1139,
+        "blitz": 856,
+        "bullet": 1231,
+        "daily": null
+      },
+      "bestRating": 1231
+    },
+    {
+      "username": "apollo1189",
+      "displayName": "apollo1189",
+      "joined": 1794884149,
+      "activityTier": "monthly",
+      "ratings": {
+        "rapid": 159,
+        "blitz": 156,
+        "bullet": 282,
+        "daily": null
+      },
+      "bestRating": 282
+    },
+    {
+      "username": "arata-vn",
+      "displayName": "arata-vn",
+      "joined": 1795034469,
+      "activityTier": "monthly",
+      "ratings": {
+        "rapid": 869,
+        "blitz": 1067,
+        "bullet": 962,
+        "daily": 737
+      },
+      "bestRating": 1067
+    },
+    {
+      "username": "darksidequee-1",
+      "displayName": "darksidequee-1",
+      "joined": 1789359007,
+      "activityTier": "monthly",
+      "ratings": {
+        "rapid": 101,
+        "blitz": 100,
+        "bullet": null,
+        "daily": 470
+      },
+      "bestRating": 470
+    },
+    {
+      "username": "eclipse-boy",
+      "displayName": "eclipse-boy",
+      "joined": 1794754141,
+      "activityTier": "monthly",
+      "ratings": {
+        "rapid": 1367,
+        "blitz": 1098,
+        "bullet": 1304,
+        "daily": 892
+      },
+      "bestRating": 1367
+    },
+    {
+      "username": "eunseuo",
+      "displayName": "eunseuo",
+      "joined": 1790146003,
+      "activityTier": "monthly",
+      "ratings": {
+        "rapid": 649,
+        "blitz": null,
+        "bullet": null,
+        "daily": 927
+      },
+      "bestRating": 927
+    },
+    {
+      "username": "felix-youngbok",
+      "displayName": "felix-youngbok",
+      "joined": 1795012394,
+      "activityTier": "monthly",
+      "ratings": {
+        "rapid": 411,
+        "blitz": 546,
+        "bullet": 560,
+        "daily": 887
+      },
+      "bestRating": 887
+    },
+    {
+      "username": "hanaminanami",
+      "displayName": "hanaminanami",
+      "joined": 1794952214,
+      "activityTier": "monthly",
+      "ratings": {
+        "rapid": 907,
+        "blitz": 785,
+        "bullet": 704,
+        "daily": 1119
+      },
+      "bestRating": 1119
+    },
+    {
+      "username": "hiyoulittle",
+      "displayName": "hiyoulittle",
+      "joined": 1789366840,
+      "activityTier": "monthly",
+      "ratings": {
+        "rapid": 946,
+        "blitz": 946,
+        "bullet": 948,
+        "daily": 1471
+      },
+      "bestRating": 1471
+    },
+    {
+      "username": "ijdsnnkals",
+      "displayName": "ijdsnnkals",
+      "joined": 1795617525,
+      "activityTier": "monthly",
+      "ratings": {
+        "rapid": 836,
+        "blitz": 710,
+        "bullet": 572,
+        "daily": 457
+      },
+      "bestRating": 836
+    },
+    {
+      "username": "i_love_chess_fr",
+      "displayName": "i_love_chess_fr",
+      "joined": 1792314713,
+      "activityTier": "monthly",
+      "ratings": {
+        "rapid": 320,
+        "blitz": 270,
+        "bullet": 232,
+        "daily": 673
+      },
+      "bestRating": 673
+    },
+    {
+      "username": "letseon133",
+      "displayName": "letseon133",
+      "joined": 1795042939,
+      "activityTier": "monthly",
+      "ratings": {
+        "rapid": 923,
+        "blitz": 648,
+        "bullet": 750,
+        "daily": 838
+      },
+      "bestRating": 923
+    },
+    {
+      "username": "mochi_clicker",
+      "displayName": "mochi_clicker",
+      "joined": 1793270406,
+      "activityTier": "monthly",
+      "ratings": {
+        "rapid": 232,
+        "blitz": 304,
+        "bullet": 227,
+        "daily": 581
+      },
+      "bestRating": 581
+    },
+    {
+      "username": "polio-patient",
+      "displayName": "polio-patient",
+      "joined": 1795091920,
+      "activityTier": "monthly",
+      "ratings": {
+        "rapid": 487,
+        "blitz": 276,
+        "bullet": 351,
+        "daily": 759
+      },
+      "bestRating": 759
+    },
+    {
+      "username": "scotish1200",
+      "displayName": "scotish1200",
+      "joined": 1791901646,
+      "activityTier": "monthly",
+      "ratings": {
+        "rapid": 110,
+        "blitz": 100,
+        "bullet": 100,
+        "daily": 875
+      },
+      "bestRating": 875
+    },
+    {
+      "username": "shadow_guy012",
+      "displayName": "shadow_guy012",
+      "joined": 1795641338,
+      "activityTier": "monthly",
+      "ratings": {
+        "rapid": 203,
+        "blitz": 178,
+        "bullet": 248,
+        "daily": null
+      },
+      "bestRating": 248
+    },
+    {
+      "username": "talie_strawberry",
+      "displayName": "talie_strawberry",
+      "joined": 1795614450,
+      "activityTier": "monthly",
+      "ratings": {
+        "rapid": 325,
+        "blitz": 375,
+        "bullet": 100,
+        "daily": null
+      },
+      "bestRating": 375
+    },
+    {
+      "username": "vapor_check",
+      "displayName": "vapor_check",
+      "joined": 1793353002,
+      "activityTier": "monthly",
+      "ratings": {
+        "rapid": 458,
+        "blitz": 424,
+        "bullet": 490,
+        "daily": 966
+      },
+      "bestRating": 966
+    },
+    {
+      "username": "vv_mentos_16",
+      "displayName": "vv_mentos_16",
+      "joined": 1793094330,
+      "activityTier": "monthly",
+      "ratings": {
+        "rapid": 1557,
+        "blitz": 1305,
+        "bullet": 1281,
+        "daily": null
+      },
+      "bestRating": 1557
+    },
+    {
+      "username": "wet-coughdrop",
+      "displayName": "wet-coughdrop",
+      "joined": 1795047694,
+      "activityTier": "monthly",
+      "ratings": {
+        "rapid": 720,
+        "blitz": 279,
+        "bullet": 361,
+        "daily": 807
+      },
+      "bestRating": 807
+    },
+    {
+      "username": "wintrdragon",
+      "displayName": "wintrdragon",
+      "joined": 1789357589,
+      "activityTier": "monthly",
+      "ratings": {
+        "rapid": 539,
+        "blitz": 473,
+        "bullet": 362,
+        "daily": 627
+      },
+      "bestRating": 627
+    },
+    {
+      "username": "xx_blood_fiend_xx",
+      "displayName": "xx_blood_fiend_xx",
+      "joined": 1795199620,
+      "activityTier": "monthly",
+      "ratings": {
+        "rapid": 1306,
+        "blitz": 1193,
+        "bullet": 960,
+        "daily": 1200
+      },
+      "bestRating": 1306
+    },
+    {
+      "username": "yeoun_seiun",
+      "displayName": "yeoun_seiun",
+      "joined": 1794956102,
+      "activityTier": "monthly",
+      "ratings": {
+        "rapid": 870,
+        "blitz": null,
+        "bullet": 637,
+        "daily": null
+      },
+      "bestRating": 870
+    },
+    {
+      "username": "anshiinrush",
+      "displayName": "anshiinrush",
+      "joined": 1789383686,
+      "activityTier": "all_time",
+      "ratings": {
+        "rapid": 924,
+        "blitz": 817,
+        "bullet": 969,
+        "daily": 760
+      },
+      "bestRating": 969
+    },
+    {
+      "username": "beanz1812",
+      "displayName": "beanz1812",
+      "joined": 1789302694,
+      "activityTier": "all_time",
+      "ratings": {
+        "rapid": 148,
+        "blitz": 219,
+        "bullet": 306,
+        "daily": 446
+      },
+      "bestRating": 446
+    },
+    {
+      "username": "breakfast-brainz",
+      "displayName": "breakfast-brainz",
+      "joined": 1789397148,
+      "activityTier": "all_time",
+      "ratings": {
+        "rapid": 547,
+        "blitz": 606,
+        "bullet": 679,
+        "daily": 486
+      },
+      "bestRating": 679
+    },
+    {
+      "username": "chan_297",
+      "displayName": "chan_297",
+      "joined": 1789227730,
+      "activityTier": "all_time",
+      "ratings": {
+        "rapid": 1203,
+        "blitz": 1157,
+        "bullet": 1362,
+        "daily": 1005
+      },
+      "bestRating": 1362
+    },
+    {
+      "username": "diodearc",
+      "displayName": "diodearc",
+      "joined": 1791701047,
+      "activityTier": "all_time",
+      "ratings": {
+        "rapid": 1272,
+        "blitz": 595,
+        "bullet": 649,
+        "daily": 1147
+      },
+      "bestRating": 1272
+    },
+    {
+      "username": "dopestockchess20",
+      "displayName": "dopestockchess20",
+      "joined": 1790866486,
+      "activityTier": "all_time",
+      "ratings": {
+        "rapid": 781,
+        "blitz": 834,
+        "bullet": 704,
+        "daily": 1122
+      },
+      "bestRating": 1122
+    },
+    {
+      "username": "dtjcookie",
+      "displayName": "dtjcookie",
+      "joined": 1789652807,
+      "activityTier": "all_time",
+      "ratings": {
+        "rapid": 417,
+        "blitz": 100,
+        "bullet": 701,
+        "daily": 195
+      },
+      "bestRating": 701
+    },
+    {
+      "username": "e3_queen-fr",
+      "displayName": "e3_queen-fr",
+      "joined": 1789220557,
+      "activityTier": "all_time",
+      "ratings": {
+        "rapid": 731,
+        "blitz": null,
+        "bullet": null,
+        "daily": 760
+      },
+      "bestRating": 760
+    },
+    {
+      "username": "godspeed-7",
+      "displayName": "godspeed-7",
+      "joined": 1789234777,
+      "activityTier": "all_time",
+      "ratings": {
+        "rapid": 602,
+        "blitz": 467,
+        "bullet": 311,
+        "daily": 754
+      },
+      "bestRating": 754
+    },
+    {
+      "username": "itzyuii",
+      "displayName": "itzyuii",
+      "joined": 1789479858,
+      "activityTier": "all_time",
+      "ratings": {
+        "rapid": 832,
+        "blitz": 578,
+        "bullet": 868,
+        "daily": 1046
+      },
+      "bestRating": 1046
+    },
+    {
+      "username": "lakku_asterion",
+      "displayName": "lakku_asterion",
+      "joined": 1789376471,
+      "activityTier": "all_time",
+      "ratings": {
+        "rapid": 816,
+        "blitz": 597,
+        "bullet": 450,
+        "daily": 714
+      },
+      "bestRating": 816
+    },
+    {
+      "username": "matcha_bear123",
+      "displayName": "matcha_bear123",
+      "joined": 1791171064,
+      "activityTier": "all_time",
+      "ratings": {
+        "rapid": 100,
+        "blitz": 123,
+        "bullet": null,
+        "daily": 136
+      },
+      "bestRating": 136
+    },
+    {
+      "username": "moko_the_gremling",
+      "displayName": "moko_the_gremling",
+      "joined": 1789756567,
+      "activityTier": "all_time",
+      "ratings": {
+        "rapid": 166,
+        "blitz": 151,
+        "bullet": 100,
+        "daily": 436
+      },
+      "bestRating": 436
+    },
+    {
+      "username": "my_whisper",
+      "displayName": "my_whisper",
+      "joined": 1789300268,
+      "activityTier": "all_time",
+      "ratings": {
+        "rapid": 502,
+        "blitz": 159,
+        "bullet": 100,
+        "daily": 553
+      },
+      "bestRating": 553
+    },
+    {
+      "username": "shadowtheonly",
+      "displayName": "shadowtheonly",
+      "joined": 1787670619,
+      "activityTier": "all_time",
+      "ratings": {
+        "rapid": 1423,
+        "blitz": 1358,
+        "bullet": 1510,
+        "daily": 1183
+      },
+      "bestRating": 1510
+    },
+    {
+      "username": "thieffy",
+      "displayName": "thieffy",
+      "joined": 1789443012,
+      "activityTier": "all_time",
+      "ratings": {
+        "rapid": null,
+        "blitz": 439,
+        "bullet": 969,
+        "daily": null
+      },
+      "bestRating": 969
+    },
+    {
+      "username": "xx_top_xx",
+      "displayName": "xx_top_xx",
+      "joined": 1791899225,
+      "activityTier": "all_time",
+      "ratings": {
+        "rapid": 637,
+        "blitz": 832,
+        "bullet": 840,
+        "daily": 379
+      },
+      "bestRating": 840
+    },
+    {
+      "username": "yoghurt_22",
+      "displayName": "yoghurt_22",
+      "joined": 1789631695,
+      "activityTier": "all_time",
+      "ratings": {
+        "rapid": 1574,
+        "blitz": 1030,
+        "bullet": 1038,
+        "daily": 1176
+      },
+      "bestRating": 1574
+    },
+    {
+      "username": "yogurtinsurance",
+      "displayName": "yogurtinsurance",
+      "joined": 1790139730,
+      "activityTier": "all_time",
+      "ratings": {
+        "rapid": 993,
+        "blitz": 577,
+        "bullet": 465,
+        "daily": 796
+      },
+      "bestRating": 993
+    }
+  ],
+  "intraClubGames": [
+    {
+      "id": "https://www.chess.com/game/live/186330038710",
+      "url": "https://www.chess.com/game/live/186330038710",
+      "endTime": 1793528986,
+      "timeClass": "blitz",
+      "timeControl": "300",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "reinhardan_astrea",
+        "rating": 823,
+        "result": "resigned"
+      },
+      "black": {
+        "username": "a_lone_ace",
+        "rating": 674,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/186330605398",
+      "url": "https://www.chess.com/game/live/186330605398",
+      "endTime": 1793529826,
+      "timeClass": "blitz",
+      "timeControl": "300",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "hanaminanami",
+        "rating": 739,
+        "result": "win"
+      },
+      "black": {
+        "username": "polio-patient",
+        "rating": 361,
+        "result": "timeout"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/186330939008",
+      "url": "https://www.chess.com/game/live/186330939008",
+      "endTime": 1793530307,
+      "timeClass": "blitz",
+      "timeControl": "300",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "polio-patient",
+        "rating": 361,
+        "result": "checkmated"
+      },
+      "black": {
+        "username": "hanaminanami",
+        "rating": 739,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/186440979304",
+      "url": "https://www.chess.com/game/live/186440979304",
+      "endTime": 1793683967,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "mizuno_yoru",
+        "rating": 1215,
+        "result": "win"
+      },
+      "black": {
+        "username": "a_lone_ace",
+        "rating": 903,
+        "result": "checkmated"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/186446060256",
+      "url": "https://www.chess.com/game/live/186446060256",
+      "endTime": 1793692740,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": true,
+      "rules": "chess",
+      "white": {
+        "username": "a_lone_ace",
+        "rating": 951,
+        "result": "win"
+      },
+      "black": {
+        "username": "i_love_chess_fr",
+        "rating": 301,
+        "result": "checkmated"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/186453484714",
+      "url": "https://www.chess.com/game/live/186453484714",
+      "endTime": 1793704636,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "kocho-senpai",
+        "rating": 658,
+        "result": "timeout"
+      },
+      "black": {
+        "username": "mizuno_yoru",
+        "rating": 1215,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/186454708758",
+      "url": "https://www.chess.com/game/live/186454708758",
+      "endTime": 1793705488,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "a_lone_ace",
+        "rating": 967,
+        "result": "win"
+      },
+      "black": {
+        "username": "kocho-senpai",
+        "rating": 658,
+        "result": "resigned"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/daily/1050986986",
+      "url": "https://www.chess.com/game/daily/1050986986",
+      "endTime": 1793894923,
+      "timeClass": "daily",
+      "timeControl": "1/259200",
+      "rated": true,
+      "rules": "chess",
+      "white": {
+        "username": "letseon133",
+        "rating": 762,
+        "result": "win"
+      },
+      "black": {
+        "username": "mid-knightmare-25",
+        "rating": 558,
+        "result": "timeout"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/186634869800",
+      "url": "https://www.chess.com/game/live/186634869800",
+      "endTime": 1793948579,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "vapor_check",
+        "rating": 426,
+        "result": "checkmated"
+      },
+      "black": {
+        "username": "mizuno_yoru",
+        "rating": 1225,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/186636634756",
+      "url": "https://www.chess.com/game/live/186636634756",
+      "endTime": 1793951050,
+      "timeClass": "blitz",
+      "timeControl": "180",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "i_love_chess_fr",
+        "rating": 270,
+        "result": "checkmated"
+      },
+      "black": {
+        "username": "vapor_check",
+        "rating": 337,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/186636663658",
+      "url": "https://www.chess.com/game/live/186636663658",
+      "endTime": 1793951312,
+      "timeClass": "blitz",
+      "timeControl": "180",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "vapor_check",
+        "rating": 337,
+        "result": "win"
+      },
+      "black": {
+        "username": "i_love_chess_fr",
+        "rating": 270,
+        "result": "checkmated"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/186636834576",
+      "url": "https://www.chess.com/game/live/186636834576",
+      "endTime": 1793951679,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "a_lone_ace",
+        "rating": 949,
+        "result": "checkmated"
+      },
+      "black": {
+        "username": "xxempatheticxx",
+        "rating": 1586,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/186826542872",
+      "url": "https://www.chess.com/game/live/186826542872",
+      "endTime": 1794205215,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": true,
+      "rules": "chess",
+      "white": {
+        "username": "a_lone_ace",
+        "rating": 967,
+        "result": "win"
+      },
+      "black": {
+        "username": "vapor_check",
+        "rating": 419,
+        "result": "checkmated"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/186830450146",
+      "url": "https://www.chess.com/game/live/186830450146",
+      "endTime": 1794212192,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "a_lone_ace",
+        "rating": 967,
+        "result": "win"
+      },
+      "black": {
+        "username": "i_love_chess_fr",
+        "rating": 306,
+        "result": "timeout"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/186997824976",
+      "url": "https://www.chess.com/game/live/186997824976",
+      "endTime": 1794417775,
+      "timeClass": "blitz",
+      "timeControl": "300",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "polio-patient",
+        "rating": 344,
+        "result": "win"
+      },
+      "black": {
+        "username": "i_love_chess_fr",
+        "rating": 270,
+        "result": "resigned"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187207372954",
+      "url": "https://www.chess.com/game/live/187207372954",
+      "endTime": 1794675908,
+      "timeClass": "blitz",
+      "timeControl": "300",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "polio-patient",
+        "rating": 265,
+        "result": "win"
+      },
+      "black": {
+        "username": "i_love_chess_fr",
+        "rating": 270,
+        "result": "resigned"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187212282650",
+      "url": "https://www.chess.com/game/live/187212282650",
+      "endTime": 1794680689,
+      "timeClass": "blitz",
+      "timeControl": "300",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "a_lone_ace",
+        "rating": 910,
+        "result": "checkmated"
+      },
+      "black": {
+        "username": "reinhardan_astrea",
+        "rating": 839,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187212769038",
+      "url": "https://www.chess.com/game/live/187212769038",
+      "endTime": 1794682125,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "kocho-senpai",
+        "rating": 715,
+        "result": "checkmated"
+      },
+      "black": {
+        "username": "mizuno_yoru",
+        "rating": 1168,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187214313090",
+      "url": "https://www.chess.com/game/live/187214313090",
+      "endTime": 1794682734,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "reinhardan_astrea",
+        "rating": 988,
+        "result": "win"
+      },
+      "black": {
+        "username": "mizuno_yoru",
+        "rating": 1168,
+        "result": "checkmated"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187214954472",
+      "url": "https://www.chess.com/game/live/187214954472",
+      "endTime": 1794683800,
+      "timeClass": "rapid",
+      "timeControl": "900+10",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "mizuno_yoru",
+        "rating": 1168,
+        "result": "agreed"
+      },
+      "black": {
+        "username": "a_lone_ace",
+        "rating": 951,
+        "result": "agreed"
+      },
+      "winnerSide": "draw"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187243305496",
+      "url": "https://www.chess.com/game/live/187243305496",
+      "endTime": 1794725035,
+      "timeClass": "rapid",
+      "timeControl": "3600",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "mizuno_yoru",
+        "rating": 1168,
+        "result": "win"
+      },
+      "black": {
+        "username": "kocho-senpai",
+        "rating": 698,
+        "result": "resigned"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187243452182",
+      "url": "https://www.chess.com/game/live/187243452182",
+      "endTime": 1794725203,
+      "timeClass": "bullet",
+      "timeControl": "60",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "kocho-senpai",
+        "rating": 273,
+        "result": "timeout"
+      },
+      "black": {
+        "username": "mizuno_yoru",
+        "rating": 834,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187244916968",
+      "url": "https://www.chess.com/game/live/187244916968",
+      "endTime": 1794727759,
+      "timeClass": "blitz",
+      "timeControl": "180",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "reinhardan_astrea",
+        "rating": 839,
+        "result": "timeout"
+      },
+      "black": {
+        "username": "i_love_chess_fr",
+        "rating": 270,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187245216822",
+      "url": "https://www.chess.com/game/live/187245216822",
+      "endTime": 1794728075,
+      "timeClass": "blitz",
+      "timeControl": "300",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "reinhardan_astrea",
+        "rating": 839,
+        "result": "win"
+      },
+      "black": {
+        "username": "i_love_chess_fr",
+        "rating": 270,
+        "result": "checkmated"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187251663826",
+      "url": "https://www.chess.com/game/live/187251663826",
+      "endTime": 1794737709,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "a_lone_ace",
+        "rating": 951,
+        "result": "win"
+      },
+      "black": {
+        "username": "i_love_chess_fr",
+        "rating": 306,
+        "result": "timeout"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187260388808",
+      "url": "https://www.chess.com/game/live/187260388808",
+      "endTime": 1794747244,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "xxempatheticxx",
+        "rating": 1531,
+        "result": "win"
+      },
+      "black": {
+        "username": "a_lone_ace",
+        "rating": 951,
+        "result": "checkmated"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187260849776",
+      "url": "https://www.chess.com/game/live/187260849776",
+      "endTime": 1794747453,
+      "timeClass": "bullet",
+      "timeControl": "120+1",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "xxempatheticxx",
+        "rating": 1405,
+        "result": "win"
+      },
+      "black": {
+        "username": "kocho-senpai",
+        "rating": 273,
+        "result": "checkmated"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187261453778",
+      "url": "https://www.chess.com/game/live/187261453778",
+      "endTime": 1794747945,
+      "timeClass": "bullet",
+      "timeControl": "10",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "i_love_chess_fr",
+        "rating": 232,
+        "result": "timeout"
+      },
+      "black": {
+        "username": "xxempatheticxx",
+        "rating": 1405,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187261480540",
+      "url": "https://www.chess.com/game/live/187261480540",
+      "endTime": 1794747980,
+      "timeClass": "bullet",
+      "timeControl": "10",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "xxempatheticxx",
+        "rating": 1405,
+        "result": "timeout"
+      },
+      "black": {
+        "username": "i_love_chess_fr",
+        "rating": 232,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187261512946",
+      "url": "https://www.chess.com/game/live/187261512946",
+      "endTime": 1794748003,
+      "timeClass": "bullet",
+      "timeControl": "10",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "i_love_chess_fr",
+        "rating": 232,
+        "result": "timeout"
+      },
+      "black": {
+        "username": "xxempatheticxx",
+        "rating": 1405,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187275189406",
+      "url": "https://www.chess.com/game/live/187275189406",
+      "endTime": 1794761475,
+      "timeClass": "blitz",
+      "timeControl": "300",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "xxempatheticxx",
+        "rating": 1098,
+        "result": "resigned"
+      },
+      "black": {
+        "username": "reinhardan_astrea",
+        "rating": 839,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187275598840",
+      "url": "https://www.chess.com/game/live/187275598840",
+      "endTime": 1794761828,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "reinhardan_astrea",
+        "rating": 988,
+        "result": "win"
+      },
+      "black": {
+        "username": "kocho-senpai",
+        "rating": 746,
+        "result": "checkmated"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187488151226",
+      "url": "https://www.chess.com/game/live/187488151226",
+      "endTime": 1795019569,
+      "timeClass": "blitz",
+      "timeControl": "300+2",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "polio-patient",
+        "rating": 291,
+        "result": "checkmated"
+      },
+      "black": {
+        "username": "xxempatheticxx",
+        "rating": 1264,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187494612482",
+      "url": "https://www.chess.com/game/live/187494612482",
+      "endTime": 1795024933,
+      "timeClass": "blitz",
+      "timeControl": "180",
+      "rated": false,
+      "rules": "chess960",
+      "white": {
+        "username": "xxempatheticxx",
+        "rating": 1270,
+        "result": "win"
+      },
+      "black": {
+        "username": "polio-patient",
+        "rating": 291,
+        "result": "timeout"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187495229032",
+      "url": "https://www.chess.com/game/live/187495229032",
+      "endTime": 1795025632,
+      "timeClass": "blitz",
+      "timeControl": "300",
+      "rated": false,
+      "rules": "chess960",
+      "white": {
+        "username": "polio-patient",
+        "rating": 291,
+        "result": "timeout"
+      },
+      "black": {
+        "username": "xxempatheticxx",
+        "rating": 1270,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187499813024",
+      "url": "https://www.chess.com/game/live/187499813024",
+      "endTime": 1795029337,
+      "timeClass": "bullet",
+      "timeControl": "120+1",
+      "rated": true,
+      "rules": "chess",
+      "white": {
+        "username": "yeoun_seiun",
+        "rating": 613,
+        "result": "abandoned"
+      },
+      "black": {
+        "username": "mizuno_yoru",
+        "rating": 939,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187605324782",
+      "url": "https://www.chess.com/game/live/187605324782",
+      "endTime": 1795163160,
+      "timeClass": "bullet",
+      "timeControl": "120+1",
+      "rated": true,
+      "rules": "chess",
+      "white": {
+        "username": "mizuno_yoru",
+        "rating": 952,
+        "result": "win"
+      },
+      "black": {
+        "username": "yeoun_seiun",
+        "rating": 566,
+        "result": "resigned"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187605416086",
+      "url": "https://www.chess.com/game/live/187605416086",
+      "endTime": 1795163257,
+      "timeClass": "bullet",
+      "timeControl": "120+1",
+      "rated": true,
+      "rules": "chess",
+      "white": {
+        "username": "mizuno_yoru",
+        "rating": 962,
+        "result": "win"
+      },
+      "black": {
+        "username": "yeoun_seiun",
+        "rating": 536,
+        "result": "checkmated"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187615566756",
+      "url": "https://www.chess.com/game/live/187615566756",
+      "endTime": 1795175325,
+      "timeClass": "bullet",
+      "timeControl": "60",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "i_love_chess_fr",
+        "rating": 232,
+        "result": "timeout"
+      },
+      "black": {
+        "username": "xxempatheticxx",
+        "rating": 1448,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187615666542",
+      "url": "https://www.chess.com/game/live/187615666542",
+      "endTime": 1795175377,
+      "timeClass": "bullet",
+      "timeControl": "60",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "xxempatheticxx",
+        "rating": 1448,
+        "result": "win"
+      },
+      "black": {
+        "username": "i_love_chess_fr",
+        "rating": 232,
+        "result": "abandoned"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187636350532",
+      "url": "https://www.chess.com/game/live/187636350532",
+      "endTime": 1795194229,
+      "timeClass": "blitz",
+      "timeControl": "300",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "xxempatheticxx",
+        "rating": 1322,
+        "result": "resigned"
+      },
+      "black": {
+        "username": "reinhardan_astrea",
+        "rating": 838,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187643870890",
+      "url": "https://www.chess.com/game/live/187643870890",
+      "endTime": 1795200602,
+      "timeClass": "bullet",
+      "timeControl": "20",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "hiyoulittle",
+        "rating": 869,
+        "result": "timeout"
+      },
+      "black": {
+        "username": "mid-knightmare-25",
+        "rating": 796,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187672497756",
+      "url": "https://www.chess.com/game/live/187672497756",
+      "endTime": 1795239986,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "ijdsnnkals",
+        "rating": 835,
+        "result": "resigned"
+      },
+      "black": {
+        "username": "kocho-senpai",
+        "rating": 802,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187672549292",
+      "url": "https://www.chess.com/game/live/187672549292",
+      "endTime": 1795240512,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "kocho-senpai",
+        "rating": 802,
+        "result": "resigned"
+      },
+      "black": {
+        "username": "ijdsnnkals",
+        "rating": 835,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187672865032",
+      "url": "https://www.chess.com/game/live/187672865032",
+      "endTime": 1795240941,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "ijdsnnkals",
+        "rating": 835,
+        "result": "win"
+      },
+      "black": {
+        "username": "kocho-senpai",
+        "rating": 802,
+        "result": "resigned"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187683115058",
+      "url": "https://www.chess.com/game/live/187683115058",
+      "endTime": 1795256277,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "a_lone_ace",
+        "rating": 1010,
+        "result": "win"
+      },
+      "black": {
+        "username": "mizuno_yoru",
+        "rating": 1174,
+        "result": "resigned"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187684332094",
+      "url": "https://www.chess.com/game/live/187684332094",
+      "endTime": 1795256749,
+      "timeClass": "bullet",
+      "timeControl": "60",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "kocho-senpai",
+        "rating": 273,
+        "result": "timeout"
+      },
+      "black": {
+        "username": "mizuno_yoru",
+        "rating": 977,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187684422170",
+      "url": "https://www.chess.com/game/live/187684422170",
+      "endTime": 1795256807,
+      "timeClass": "bullet",
+      "timeControl": "60",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "mizuno_yoru",
+        "rating": 977,
+        "result": "resigned"
+      },
+      "black": {
+        "username": "kocho-senpai",
+        "rating": 273,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187684192170",
+      "url": "https://www.chess.com/game/live/187684192170",
+      "endTime": 1795257089,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "xxempatheticxx",
+        "rating": 1525,
+        "result": "win"
+      },
+      "black": {
+        "username": "a_lone_ace",
+        "rating": 1010,
+        "result": "checkmated"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187685366948",
+      "url": "https://www.chess.com/game/live/187685366948",
+      "endTime": 1795257923,
+      "timeClass": "bullet",
+      "timeControl": "60",
+      "rated": true,
+      "rules": "chess",
+      "white": {
+        "username": "itz_meow90",
+        "rating": 948,
+        "result": "resigned"
+      },
+      "black": {
+        "username": "mid-knightmare-25",
+        "rating": 808,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187685431862",
+      "url": "https://www.chess.com/game/live/187685431862",
+      "endTime": 1795258039,
+      "timeClass": "bullet",
+      "timeControl": "60",
+      "rated": true,
+      "rules": "chess",
+      "white": {
+        "username": "mid-knightmare-25",
+        "rating": 803,
+        "result": "checkmated"
+      },
+      "black": {
+        "username": "itz_meow90",
+        "rating": 968,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187685532244",
+      "url": "https://www.chess.com/game/live/187685532244",
+      "endTime": 1795258107,
+      "timeClass": "bullet",
+      "timeControl": "60",
+      "rated": true,
+      "rules": "chess",
+      "white": {
+        "username": "itz_meow90",
+        "rating": 985,
+        "result": "win"
+      },
+      "black": {
+        "username": "mid-knightmare-25",
+        "rating": 798,
+        "result": "resigned"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187685590736",
+      "url": "https://www.chess.com/game/live/187685590736",
+      "endTime": 1795258243,
+      "timeClass": "bullet",
+      "timeControl": "60",
+      "rated": true,
+      "rules": "chess",
+      "white": {
+        "username": "mid-knightmare-25",
+        "rating": 810,
+        "result": "win"
+      },
+      "black": {
+        "username": "itz_meow90",
+        "rating": 944,
+        "result": "timeout"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187685710892",
+      "url": "https://www.chess.com/game/live/187685710892",
+      "endTime": 1795258369,
+      "timeClass": "bullet",
+      "timeControl": "60",
+      "rated": true,
+      "rules": "chess",
+      "white": {
+        "username": "itz_meow90",
+        "rating": 961,
+        "result": "win"
+      },
+      "black": {
+        "username": "mid-knightmare-25",
+        "rating": 805,
+        "result": "checkmated"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187685819828",
+      "url": "https://www.chess.com/game/live/187685819828",
+      "endTime": 1795258490,
+      "timeClass": "bullet",
+      "timeControl": "60",
+      "rated": true,
+      "rules": "chess",
+      "white": {
+        "username": "mid-knightmare-25",
+        "rating": 800,
+        "result": "checkmated"
+      },
+      "black": {
+        "username": "itz_meow90",
+        "rating": 975,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187685924040",
+      "url": "https://www.chess.com/game/live/187685924040",
+      "endTime": 1795258609,
+      "timeClass": "bullet",
+      "timeControl": "60",
+      "rated": true,
+      "rules": "chess",
+      "white": {
+        "username": "itz_meow90",
+        "rating": 941,
+        "result": "timeout"
+      },
+      "black": {
+        "username": "mid-knightmare-25",
+        "rating": 812,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187686029124",
+      "url": "https://www.chess.com/game/live/187686029124",
+      "endTime": 1795258664,
+      "timeClass": "bullet",
+      "timeControl": "60",
+      "rated": true,
+      "rules": "chess",
+      "white": {
+        "username": "mid-knightmare-25",
+        "rating": 823,
+        "result": "win"
+      },
+      "black": {
+        "username": "itz_meow90",
+        "rating": 911,
+        "result": "checkmated"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187687080780",
+      "url": "https://www.chess.com/game/live/187687080780",
+      "endTime": 1795260366,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "mochi_clicker",
+        "rating": 271,
+        "result": "checkmated"
+      },
+      "black": {
+        "username": "lakku_asterion",
+        "rating": 774,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187696749344",
+      "url": "https://www.chess.com/game/live/187696749344",
+      "endTime": 1795270384,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "kocho-senpai",
+        "rating": 810,
+        "result": "abandoned"
+      },
+      "black": {
+        "username": "reinhardan_astrea",
+        "rating": 976,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187709832990",
+      "url": "https://www.chess.com/game/live/187709832990",
+      "endTime": 1795281828,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "yeoun_seiun",
+        "rating": 907,
+        "result": "agreed"
+      },
+      "black": {
+        "username": "mizuno_yoru",
+        "rating": 1200,
+        "result": "agreed"
+      },
+      "winnerSide": "draw"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187709969104",
+      "url": "https://www.chess.com/game/live/187709969104",
+      "endTime": 1795282012,
+      "timeClass": "bullet",
+      "timeControl": "120+1",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "yeoun_seiun",
+        "rating": 536,
+        "result": "checkmated"
+      },
+      "black": {
+        "username": "mizuno_yoru",
+        "rating": 977,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187710378202",
+      "url": "https://www.chess.com/game/live/187710378202",
+      "endTime": 1795282365,
+      "timeClass": "bullet",
+      "timeControl": "120+1",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "yeoun_seiun",
+        "rating": 536,
+        "result": "resigned"
+      },
+      "black": {
+        "username": "mizuno_yoru",
+        "rating": 977,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187710695376",
+      "url": "https://www.chess.com/game/live/187710695376",
+      "endTime": 1795282615,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "yeoun_seiun",
+        "rating": 907,
+        "result": "agreed"
+      },
+      "black": {
+        "username": "mizuno_yoru",
+        "rating": 1200,
+        "result": "agreed"
+      },
+      "winnerSide": "draw"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187710994710",
+      "url": "https://www.chess.com/game/live/187710994710",
+      "endTime": 1795282931,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "mizuno_yoru",
+        "rating": 1200,
+        "result": "win"
+      },
+      "black": {
+        "username": "yeoun_seiun",
+        "rating": 907,
+        "result": "checkmated"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187711187800",
+      "url": "https://www.chess.com/game/live/187711187800",
+      "endTime": 1795283108,
+      "timeClass": "bullet",
+      "timeControl": "60",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "yeoun_seiun",
+        "rating": 536,
+        "result": "agreed"
+      },
+      "black": {
+        "username": "mizuno_yoru",
+        "rating": 977,
+        "result": "agreed"
+      },
+      "winnerSide": "draw"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187711547574",
+      "url": "https://www.chess.com/game/live/187711547574",
+      "endTime": 1795283459,
+      "timeClass": "bullet",
+      "timeControl": "60",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "mizuno_yoru",
+        "rating": 977,
+        "result": "win"
+      },
+      "black": {
+        "username": "yeoun_seiun",
+        "rating": 536,
+        "result": "resigned"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187711797122",
+      "url": "https://www.chess.com/game/live/187711797122",
+      "endTime": 1795283619,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "yeoun_seiun",
+        "rating": 907,
+        "result": "agreed"
+      },
+      "black": {
+        "username": "mizuno_yoru",
+        "rating": 1200,
+        "result": "agreed"
+      },
+      "winnerSide": "draw"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187711881940",
+      "url": "https://www.chess.com/game/live/187711881940",
+      "endTime": 1795283811,
+      "timeClass": "bullet",
+      "timeControl": "60",
+      "rated": true,
+      "rules": "chess",
+      "white": {
+        "username": "mizuno_yoru",
+        "rating": 984,
+        "result": "win"
+      },
+      "black": {
+        "username": "yeoun_seiun",
+        "rating": 515,
+        "result": "timeout"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187712180736",
+      "url": "https://www.chess.com/game/live/187712180736",
+      "endTime": 1795283975,
+      "timeClass": "bullet",
+      "timeControl": "60",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "yeoun_seiun",
+        "rating": 515,
+        "result": "agreed"
+      },
+      "black": {
+        "username": "mizuno_yoru",
+        "rating": 984,
+        "result": "agreed"
+      },
+      "winnerSide": "draw"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187712274626",
+      "url": "https://www.chess.com/game/live/187712274626",
+      "endTime": 1795284135,
+      "timeClass": "bullet",
+      "timeControl": "60",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "mizuno_yoru",
+        "rating": 984,
+        "result": "win"
+      },
+      "black": {
+        "username": "yeoun_seiun",
+        "rating": 515,
+        "result": "checkmated"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187741802520",
+      "url": "https://www.chess.com/game/live/187741802520",
+      "endTime": 1795323584,
+      "timeClass": "bullet",
+      "timeControl": "120+1",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "mizuno_yoru",
+        "rating": 990,
+        "result": "win"
+      },
+      "black": {
+        "username": "kocho-senpai",
+        "rating": 265,
+        "result": "checkmated"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187741918304",
+      "url": "https://www.chess.com/game/live/187741918304",
+      "endTime": 1795323725,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "kocho-senpai",
+        "rating": 810,
+        "result": "agreed"
+      },
+      "black": {
+        "username": "mizuno_yoru",
+        "rating": 1200,
+        "result": "agreed"
+      },
+      "winnerSide": "draw"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187741988764",
+      "url": "https://www.chess.com/game/live/187741988764",
+      "endTime": 1795323846,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "mizuno_yoru",
+        "rating": 1200,
+        "result": "agreed"
+      },
+      "black": {
+        "username": "kocho-senpai",
+        "rating": 810,
+        "result": "agreed"
+      },
+      "winnerSide": "draw"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187742059476",
+      "url": "https://www.chess.com/game/live/187742059476",
+      "endTime": 1795324125,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "kocho-senpai",
+        "rating": 810,
+        "result": "resigned"
+      },
+      "black": {
+        "username": "mizuno_yoru",
+        "rating": 1200,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187742224628",
+      "url": "https://www.chess.com/game/live/187742224628",
+      "endTime": 1795324238,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "mizuno_yoru",
+        "rating": 1200,
+        "result": "agreed"
+      },
+      "black": {
+        "username": "kocho-senpai",
+        "rating": 810,
+        "result": "agreed"
+      },
+      "winnerSide": "draw"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187742295094",
+      "url": "https://www.chess.com/game/live/187742295094",
+      "endTime": 1795324416,
+      "timeClass": "bullet",
+      "timeControl": "120+1",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "kocho-senpai",
+        "rating": 265,
+        "result": "resigned"
+      },
+      "black": {
+        "username": "mizuno_yoru",
+        "rating": 990,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187742478122",
+      "url": "https://www.chess.com/game/live/187742478122",
+      "endTime": 1795324723,
+      "timeClass": "bullet",
+      "timeControl": "60",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "mizuno_yoru",
+        "rating": 990,
+        "result": "win"
+      },
+      "black": {
+        "username": "kocho-senpai",
+        "rating": 265,
+        "result": "checkmated"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187745993032",
+      "url": "https://www.chess.com/game/live/187745993032",
+      "endTime": 1795330404,
+      "timeClass": "bullet",
+      "timeControl": "120+1",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "mizuno_yoru",
+        "rating": 1001,
+        "result": "agreed"
+      },
+      "black": {
+        "username": "yeoun_seiun",
+        "rating": 515,
+        "result": "agreed"
+      },
+      "winnerSide": "draw"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187746060508",
+      "url": "https://www.chess.com/game/live/187746060508",
+      "endTime": 1795330588,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "yeoun_seiun",
+        "rating": 907,
+        "result": "resigned"
+      },
+      "black": {
+        "username": "mizuno_yoru",
+        "rating": 1200,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187746230064",
+      "url": "https://www.chess.com/game/live/187746230064",
+      "endTime": 1795330865,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "mizuno_yoru",
+        "rating": 1200,
+        "result": "win"
+      },
+      "black": {
+        "username": "yeoun_seiun",
+        "rating": 907,
+        "result": "resigned"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187746397346",
+      "url": "https://www.chess.com/game/live/187746397346",
+      "endTime": 1795331333,
+      "timeClass": "bullet",
+      "timeControl": "120+1",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "mizuno_yoru",
+        "rating": 1001,
+        "result": "win"
+      },
+      "black": {
+        "username": "yeoun_seiun",
+        "rating": 515,
+        "result": "timeout"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187751530638",
+      "url": "https://www.chess.com/game/live/187751530638",
+      "endTime": 1795338360,
+      "timeClass": "bullet",
+      "timeControl": "60",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "kocho-senpai",
+        "rating": 265,
+        "result": "agreed"
+      },
+      "black": {
+        "username": "vapor_check",
+        "rating": 507,
+        "result": "agreed"
+      },
+      "winnerSide": "draw"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187837122912",
+      "url": "https://www.chess.com/game/live/187837122912",
+      "endTime": 1795441039,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": true,
+      "rules": "chess",
+      "white": {
+        "username": "kocho-senpai",
+        "rating": 803,
+        "result": "win"
+      },
+      "black": {
+        "username": "myheartplayedthedutches",
+        "rating": 767,
+        "result": "checkmated"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187837215678",
+      "url": "https://www.chess.com/game/live/187837215678",
+      "endTime": 1795441123,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": true,
+      "rules": "chess",
+      "white": {
+        "username": "myheartplayedthedutches",
+        "rating": 754,
+        "result": "resigned"
+      },
+      "black": {
+        "username": "kocho-senpai",
+        "rating": 810,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187858012862",
+      "url": "https://www.chess.com/game/live/187858012862",
+      "endTime": 1795460180,
+      "timeClass": "rapid",
+      "timeControl": "600+5",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "polio-patient",
+        "rating": 487,
+        "result": "resigned"
+      },
+      "black": {
+        "username": "hanaminanami",
+        "rating": 930,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187890853014",
+      "url": "https://www.chess.com/game/live/187890853014",
+      "endTime": 1795503888,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": true,
+      "rules": "chess",
+      "white": {
+        "username": "a_lone_ace",
+        "rating": 1010,
+        "result": "win"
+      },
+      "black": {
+        "username": "i_love_chess_fr",
+        "rating": 320,
+        "result": "checkmated"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187960853588",
+      "url": "https://www.chess.com/game/live/187960853588",
+      "endTime": 1795580883,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": true,
+      "rules": "chess",
+      "white": {
+        "username": "kocho-senpai",
+        "rating": 894,
+        "result": "win"
+      },
+      "black": {
+        "username": "myheartplayedthedutches",
+        "rating": 779,
+        "result": "checkmated"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187995567266",
+      "url": "https://www.chess.com/game/live/187995567266",
+      "endTime": 1795621156,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": true,
+      "rules": "chess",
+      "white": {
+        "username": "mid-knightmare-25",
+        "rating": 1466,
+        "result": "win"
+      },
+      "black": {
+        "username": "hiyoulittle",
+        "rating": 853,
+        "result": "resigned"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/187996229454",
+      "url": "https://www.chess.com/game/live/187996229454",
+      "endTime": 1795622175,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": true,
+      "rules": "chess",
+      "white": {
+        "username": "hiyoulittle",
+        "rating": 853,
+        "result": "checkmated"
+      },
+      "black": {
+        "username": "mid-knightmare-25",
+        "rating": 1466,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/188072750662",
+      "url": "https://www.chess.com/game/live/188072750662",
+      "endTime": 1795708493,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": true,
+      "rules": "chess",
+      "white": {
+        "username": "mid-knightmare-25",
+        "rating": 1471,
+        "result": "win"
+      },
+      "black": {
+        "username": "hiyoulittle",
+        "rating": 845,
+        "result": "resigned"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/188127329454",
+      "url": "https://www.chess.com/game/live/188127329454",
+      "endTime": 1795773730,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "kio-kuro",
+        "rating": 460,
+        "result": "win"
+      },
+      "black": {
+        "username": "a_lone_ace",
+        "rating": 1010,
+        "result": "checkmated"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/188190753628",
+      "url": "https://www.chess.com/game/live/188190753628",
+      "endTime": 1795841360,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": true,
+      "rules": "chess",
+      "white": {
+        "username": "yeoun_seiun",
+        "rating": 870,
+        "result": "resigned"
+      },
+      "black": {
+        "username": "kocho-senpai",
+        "rating": 919,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/188191707632",
+      "url": "https://www.chess.com/game/live/188191707632",
+      "endTime": 1795842780,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": true,
+      "rules": "chess",
+      "white": {
+        "username": "kocho-senpai",
+        "rating": 932,
+        "result": "win"
+      },
+      "black": {
+        "username": "myheartplayedthedutches",
+        "rating": 793,
+        "result": "resigned"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/188192427152",
+      "url": "https://www.chess.com/game/live/188192427152",
+      "endTime": 1795844416,
+      "timeClass": "blitz",
+      "timeControl": "300",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "kocho-senpai",
+        "rating": 559,
+        "result": "checkmated"
+      },
+      "black": {
+        "username": "xxempatheticxx",
+        "rating": 1507,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/188192965660",
+      "url": "https://www.chess.com/game/live/188192965660",
+      "endTime": 1795844767,
+      "timeClass": "blitz",
+      "timeControl": "180+2",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "xxempatheticxx",
+        "rating": 1507,
+        "result": "abandoned"
+      },
+      "black": {
+        "username": "vapor_check",
+        "rating": 412,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/188193076518",
+      "url": "https://www.chess.com/game/live/188193076518",
+      "endTime": 1795844922,
+      "timeClass": "blitz",
+      "timeControl": "180+2",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "vapor_check",
+        "rating": 412,
+        "result": "checkmated"
+      },
+      "black": {
+        "username": "xxempatheticxx",
+        "rating": 1507,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/188192995572",
+      "url": "https://www.chess.com/game/live/188192995572",
+      "endTime": 1795844968,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "a_lone_ace",
+        "rating": 1018,
+        "result": "win"
+      },
+      "black": {
+        "username": "kocho-senpai",
+        "rating": 932,
+        "result": "resigned"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/188193239012",
+      "url": "https://www.chess.com/game/live/188193239012",
+      "endTime": 1795846323,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "xxempatheticxx",
+        "rating": 1611,
+        "result": "stalemate"
+      },
+      "black": {
+        "username": "kocho-senpai",
+        "rating": 932,
+        "result": "stalemate"
+      },
+      "winnerSide": "draw"
+    },
+    {
+      "id": "https://www.chess.com/game/live/188206575462",
+      "url": "https://www.chess.com/game/live/188206575462",
+      "endTime": 1795862564,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": false,
+      "rules": "oddschess",
+      "white": {
+        "username": "xxempatheticxx",
+        "rating": 1629,
+        "result": "checkmated"
+      },
+      "black": {
+        "username": "a_lone_ace",
+        "rating": 1018,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/188207273108",
+      "url": "https://www.chess.com/game/live/188207273108",
+      "endTime": 1795862875,
+      "timeClass": "blitz",
+      "timeControl": "180",
+      "rated": false,
+      "rules": "oddschess",
+      "white": {
+        "username": "xxempatheticxx",
+        "rating": 1515,
+        "result": "resigned"
+      },
+      "black": {
+        "username": "a_lone_ace",
+        "rating": 900,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/188207498026",
+      "url": "https://www.chess.com/game/live/188207498026",
+      "endTime": 1795863155,
+      "timeClass": "blitz",
+      "timeControl": "180",
+      "rated": false,
+      "rules": "oddschess",
+      "white": {
+        "username": "xxempatheticxx",
+        "rating": 1515,
+        "result": "resigned"
+      },
+      "black": {
+        "username": "a_lone_ace",
+        "rating": 900,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/188210452062",
+      "url": "https://www.chess.com/game/live/188210452062",
+      "endTime": 1795866865,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": false,
+      "rules": "oddschess",
+      "white": {
+        "username": "a_lone_ace",
+        "rating": 1018,
+        "result": "resigned"
+      },
+      "black": {
+        "username": "i_love_chess_fr",
+        "rating": 320,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/188243565626",
+      "url": "https://www.chess.com/game/live/188243565626",
+      "endTime": 1795895056,
+      "timeClass": "blitz",
+      "timeControl": "300",
+      "rated": true,
+      "rules": "chess960",
+      "white": {
+        "username": "myheartplayedthedutches",
+        "rating": 730,
+        "result": "resigned"
+      },
+      "black": {
+        "username": "mizuno_yoru",
+        "rating": 1268,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/188243652574",
+      "url": "https://www.chess.com/game/live/188243652574",
+      "endTime": 1795895176,
+      "timeClass": "blitz",
+      "timeControl": "300",
+      "rated": true,
+      "rules": "chess960",
+      "white": {
+        "username": "mizuno_yoru",
+        "rating": 1302,
+        "result": "win"
+      },
+      "black": {
+        "username": "myheartplayedthedutches",
+        "rating": 696,
+        "result": "checkmated"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/188243787502",
+      "url": "https://www.chess.com/game/live/188243787502",
+      "endTime": 1795895250,
+      "timeClass": "blitz",
+      "timeControl": "300",
+      "rated": true,
+      "rules": "chess960",
+      "white": {
+        "username": "myheartplayedthedutches",
+        "rating": 673,
+        "result": "abandoned"
+      },
+      "black": {
+        "username": "mizuno_yoru",
+        "rating": 1325,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/188272450588",
+      "url": "https://www.chess.com/game/live/188272450588",
+      "endTime": 1795934056,
+      "timeClass": "blitz",
+      "timeControl": "300",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "talie_strawberry",
+        "rating": 375,
+        "result": "resigned"
+      },
+      "black": {
+        "username": "a_lone_ace",
+        "rating": 939,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/188354814534",
+      "url": "https://www.chess.com/game/live/188354814534",
+      "endTime": 1796027867,
+      "timeClass": "blitz",
+      "timeControl": "180",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "a_lone_ace",
+        "rating": 979,
+        "result": "checkmated"
+      },
+      "black": {
+        "username": "xxempatheticxx",
+        "rating": 1511,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/188430120522",
+      "url": "https://www.chess.com/game/live/188430120522",
+      "endTime": 1796109187,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "i_love_chess_fr",
+        "rating": 320,
+        "result": "win"
+      },
+      "black": {
+        "username": "a_lone_ace",
+        "rating": 1018,
+        "result": "checkmated"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/188432289118",
+      "url": "https://www.chess.com/game/live/188432289118",
+      "endTime": 1796111446,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "xxempatheticxx",
+        "rating": 1622,
+        "result": "win"
+      },
+      "black": {
+        "username": "ystrawberry",
+        "rating": 1139,
+        "result": "resigned"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/188432943610",
+      "url": "https://www.chess.com/game/live/188432943610",
+      "endTime": 1796112606,
+      "timeClass": "blitz",
+      "timeControl": "300",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "ystrawberry",
+        "rating": 863,
+        "result": "timeout"
+      },
+      "black": {
+        "username": "a_lone_ace",
+        "rating": 937,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/188436647820",
+      "url": "https://www.chess.com/game/live/188436647820",
+      "endTime": 1796116946,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "xxempatheticxx",
+        "rating": 1622,
+        "result": "win"
+      },
+      "black": {
+        "username": "ystrawberry",
+        "rating": 1139,
+        "result": "checkmated"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/188437252420",
+      "url": "https://www.chess.com/game/live/188437252420",
+      "endTime": 1796117596,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "ystrawberry",
+        "rating": 1139,
+        "result": "resigned"
+      },
+      "black": {
+        "username": "xxempatheticxx",
+        "rating": 1622,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/188458220802",
+      "url": "https://www.chess.com/game/live/188458220802",
+      "endTime": 1796137149,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "xxempatheticxx",
+        "rating": 1638,
+        "result": "checkmated"
+      },
+      "black": {
+        "username": "hanaminanami",
+        "rating": 907,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/188477853470",
+      "url": "https://www.chess.com/game/live/188477853470",
+      "endTime": 1796151767,
+      "timeClass": "rapid",
+      "timeControl": "900+10",
+      "rated": true,
+      "rules": "chess",
+      "white": {
+        "username": "kocho-senpai",
+        "rating": 905,
+        "result": "win"
+      },
+      "black": {
+        "username": "myheartplayedthedutches",
+        "rating": 773,
+        "result": "checkmated"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/188478070252",
+      "url": "https://www.chess.com/game/live/188478070252",
+      "endTime": 1796151789,
+      "timeClass": "rapid",
+      "timeControl": "900+10",
+      "rated": true,
+      "rules": "chess",
+      "white": {
+        "username": "myheartplayedthedutches",
+        "rating": 768,
+        "result": "resigned"
+      },
+      "black": {
+        "username": "kocho-senpai",
+        "rating": 910,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/188478102298",
+      "url": "https://www.chess.com/game/live/188478102298",
+      "endTime": 1796151872,
+      "timeClass": "rapid",
+      "timeControl": "900+10",
+      "rated": true,
+      "rules": "chess",
+      "white": {
+        "username": "kocho-senpai",
+        "rating": 915,
+        "result": "win"
+      },
+      "black": {
+        "username": "myheartplayedthedutches",
+        "rating": 763,
+        "result": "resigned"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/188478197876",
+      "url": "https://www.chess.com/game/live/188478197876",
+      "endTime": 1796151930,
+      "timeClass": "rapid",
+      "timeControl": "900+10",
+      "rated": true,
+      "rules": "chess",
+      "white": {
+        "username": "myheartplayedthedutches",
+        "rating": 758,
+        "result": "checkmated"
+      },
+      "black": {
+        "username": "kocho-senpai",
+        "rating": 920,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/188478275820",
+      "url": "https://www.chess.com/game/live/188478275820",
+      "endTime": 1796152101,
+      "timeClass": "rapid",
+      "timeControl": "900+10",
+      "rated": true,
+      "rules": "chess",
+      "white": {
+        "username": "kocho-senpai",
+        "rating": 925,
+        "result": "win"
+      },
+      "black": {
+        "username": "myheartplayedthedutches",
+        "rating": 753,
+        "result": "checkmated"
+      },
+      "winnerSide": "white"
+    },
+    {
+      "id": "https://www.chess.com/game/live/188478485828",
+      "url": "https://www.chess.com/game/live/188478485828",
+      "endTime": 1796152234,
+      "timeClass": "rapid",
+      "timeControl": "900+10",
+      "rated": true,
+      "rules": "chess",
+      "white": {
+        "username": "myheartplayedthedutches",
+        "rating": 749,
+        "result": "resigned"
+      },
+      "black": {
+        "username": "kocho-senpai",
+        "rating": 929,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    },
+    {
+      "id": "https://www.chess.com/game/live/188510508416",
+      "url": "https://www.chess.com/game/live/188510508416",
+      "endTime": 1796192759,
+      "timeClass": "rapid",
+      "timeControl": "600",
+      "rated": false,
+      "rules": "chess",
+      "white": {
+        "username": "ystrawberry",
+        "rating": 1139,
+        "result": "resigned"
+      },
+      "black": {
+        "username": "xxempatheticxx",
+        "rating": 1638,
+        "result": "win"
+      },
+      "winnerSide": "black"
+    }
+  ],
+  "matchPerformances": []
+}
